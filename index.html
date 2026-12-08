@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estúdio de Loops</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Syne:wght@500;700;800&amp;display=swap">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./engine.js"></script>
+<script defer src="./script.js"></script>
+</head>
+<body>
+
+<header><h1>Estúdio de Loops</h1><output id="fps">— FPS</output></header>
+<main>
+  <nav aria-label="Shaders" id="works"></nav>
+  <div class="surface" id="screen"><canvas aria-hidden="true"></canvas></div>
+  <aside>
+    <h2>Parâmetros</h2>
+    <label>Velocidade <input id="uSpeed" type="range" min="0.25" max="2.5" step="0.05" value="1"></label>
+    <label>Frequência <input id="uFreq" type="range" min="4" max="40" value="18"></label>
+    <label>Distorção <input id="uDistort" type="range" min="0" max="2" step="0.05" value="1"></label>
+    <label>Matiz <input id="uHue" type="range" min="0" max="1" step="0.01" value="0"></label>
+    <button id="freeze" aria-pressed="false">Congelar frame</button>
+    <button id="copy">Copiar Código GLSL</button>
+    <p id="status" role="status"></p>
+    <textarea id="code" aria-label="Código GLSL" readonly hidden></textarea>
+  </aside>
+</main>
+</body>
+</html>
