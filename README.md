@@ -9,6 +9,10 @@
 Laboratório de animações em loop com quatro shaders.<br>
 Ajuste a frequência e a distorção de efeitos como plasma e moiré.
 
+## Interação
+
+Alterne entre os quatro shaders. Cada escolha abre uma máscara circular a partir de um ponto diferente da tela.
+
 ## Tecnologias
 
 JavaScript, WebGL, GLSL.
