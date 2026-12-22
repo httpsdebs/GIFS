@@ -149,7 +149,7 @@ for(const control of controls) control.addEventListener('input',scene.redraw);
 freeze.addEventListener('click',()=>{
   scene.state.paused=!scene.state.paused;
   freeze.setAttribute('aria-pressed',String(scene.state.paused));
-  freeze.textContent=scene.state.paused?'Retomar loop':'Congelar frame';
+  freeze.textContent=scene.state.paused?'Retomar loop':'Congelar quadro';
   scene.redraw();
 });
 document.querySelector('#copy').addEventListener('click',async()=>{
