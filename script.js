@@ -118,12 +118,26 @@ const scene=createScene({
 const menu=document.querySelector('#works');
 const status=document.querySelector('#status');
 const code=document.querySelector('#code');
+const screenLayer=document.querySelector('#screen');
+let wipe;
+reduced.addEventListener('change',()=>wipe?.cancel());
 works.forEach(({title},index)=>{
   const button=document.createElement('button');
   button.textContent=title;
   button.setAttribute('aria-pressed',String(index===0));
   button.addEventListener('click',()=>{
+    if(index===scene.state.index) return;
+    wipe?.cancel();
     scene.state.index=index;
+    if(!reduced.matches){
+      const origins=['0% 50%','50% 50%','100% 0%','50% 100%'];
+      const origin=origins[index];
+      const layer=screenLayer.querySelector('canvas:not([hidden])');
+      wipe=layer.animate([
+        {clipPath:'circle(0% at '+origin+')'},
+        {clipPath:'circle(150% at '+origin+')'}
+      ],{duration:590,easing:'cubic-bezier(.3,.1,.3,1)'});
+    }
     Array.from(menu.children).forEach((item,i)=>item.setAttribute('aria-pressed',String(index===i)));
     code.hidden=true;
     status.textContent='';
