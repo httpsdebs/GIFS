@@ -1,16 +1,27 @@
+![Estúdio de Loops — Quatro efeitos em GLSL](./assets/cover.svg)
+
 # Estúdio de Loops
 
-Estúdio de animações em loop com quatro shaders GLSL.
+**[Demonstração ao vivo (GitHub Pages)](https://httpsdebs.github.io/GIFS/)**
+
+## O que é
+
+Laboratório de animações em loop com quatro shaders.<br>
+Ajuste a frequência e a distorção de efeitos como plasma e moiré.
+
+## Tecnologias
+
+JavaScript, WebGL, GLSL.
+
+## Execução local
+
+Na raiz do repositório, execute `python3 -m http.server 8000` e abra [localhost:8000](http://localhost:8000/).
 
 ## O que faz
 
 - Alterna entre plasma, túnel, moiré e topografia.
 - Ajusta velocidade, frequência, distorção e matiz.
 - Congela a animação e permite copiar o fragment shader.
-
-**Tecnologias** · JavaScript, WebGL e GLSL
-
-**Como abrir ou rodar** · Abra [index.html](index.html) no navegador.
 
 **Fontes e créditos** · Shaders disponíveis no código do projeto.
 
